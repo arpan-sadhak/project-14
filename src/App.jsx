@@ -9,7 +9,7 @@ import Gallery from "./components/Gallery";
 import Reasons from "./components/Reasons";
 import Timeline from "./components/Timeline";
 import Message from "./components/Message";
-import Gift from "./components/gift";
+import Gift from "./components/Gift";
 
 import { useState } from "react";
 import ProposalModal from "./components/ProposalModal";
