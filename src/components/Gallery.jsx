@@ -4,19 +4,19 @@ import "./Gallery.css";
 const Gallery = () => {
   const items = [
     {
-      img: "/images/IMG-20251028-WA0051.jpg",
+      img: `${import.meta.env.BASE_URL}images/IMG-20251028-WA0051.jpg`,
       text: "Adventures Together",
     },
     {
-      img: "/images/IMG-20260202-WA0061.jpg",
+      img: `${import.meta.env.BASE_URL}images/IMG-20260202-WA0061.jpg`,
       text: "Making Memories",
     },
     {
-      img: "/images/IMG-20251222-WA0010.jpg",
+      img: `${import.meta.env.BASE_URL}images/IMG-20251222-WA0010.jpg`,
       text: "Sweet Moments",
     },
     {
-      img: "/images/IMG-20251028-WA0047.jpg",
+      img: `${import.meta.env.BASE_URL}images/IMG-20251028-WA0047.jpg`,
       text: "Happiness & Laughter",
     },
   ];
