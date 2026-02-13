@@ -1,6 +1,5 @@
 import React from "react";
 
-
 const Gallery = () => {
   const items = [
     {
@@ -28,12 +27,9 @@ const Gallery = () => {
       <div className="gallery-container">
         {items.map((item, index) => (
           <div className="gallery-card" key={index}>
-            <img
-              src={item.img}
-              alt={item.text}
-              className="gallery-image"
-              loading="lazy"
-            />
+            {/* ⚠️ NO extra class on img — App.css targets .gallery-card img */}
+            <img src={item.img} alt={item.text} loading="lazy" />
+
             <div className="gallery-overlay">
               <p>{item.text}</p>
             </div>
