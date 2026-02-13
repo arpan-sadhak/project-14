@@ -3,19 +3,19 @@ import React from "react";
 const Gallery = () => {
   const items = [
     {
-      img: `${import.meta.env.BASE_URL}images/IMG-20251028-WA0051.jpg`,
+      img: "/images/IMG-20251028-WA0051.jpg",
       text: "Adventures Together",
     },
     {
-      img: `${import.meta.env.BASE_URL}images/IMG-20260202-WA0061.jpg`,
+      img: "/images/IMG-20260202-WA0061.jpg",
       text: "Making Memories",
     },
     {
-      img: `${import.meta.env.BASE_URL}images/IMG-20251222-WA0010.jpg`,
+      img: "/images/IMG-20251222-WA0010.jpg",
       text: "Sweet Moments",
     },
     {
-      img: `${import.meta.env.BASE_URL}images/IMG-20251028-WA0047.jpg`,
+      img: "/images/IMG-20251028-WA0047.jpg",
       text: "Happiness & Laughter",
     },
   ];
@@ -27,7 +27,7 @@ const Gallery = () => {
       <div className="gallery-container">
         {items.map((item, index) => (
           <div className="gallery-card" key={index}>
-            {/* ⚠️ NO extra class on img — App.css targets .gallery-card img */}
+            {/* ⚠️ no extra class here — App.css styles .gallery-card img */}
             <img src={item.img} alt={item.text} loading="lazy" />
 
             <div className="gallery-overlay">
