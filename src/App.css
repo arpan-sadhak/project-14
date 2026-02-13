@@ -210,9 +210,8 @@ section {
 }
 
 .section-content {
-  max-width: 1200px;
+  max-width: 100vw;
   width: 100%;
-  margin: 0 auto;
 }
 
 /* Hero Section */
