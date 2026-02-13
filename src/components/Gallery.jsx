@@ -21,32 +21,31 @@ const Gallery = () => {
   ];
 
   return (
-    <section id="gallery">
-      <div className="section-content">
+   <section id="gallery">
+  <div className="section-content">
 
-        <div className="gallery-header">
-          <h2>Our Gallery</h2>
+    <div className="gallery-header">
+      <h2>Our Gallery</h2>
+    </div>
+
+    <div className="gallery-grid">
+      {items.map((item, index) => (
+        <div
+          className="gallery-item"
+          key={index}
+          data-moment={item.text}
+        >
+          <img
+            src={item.img}
+            alt={item.text}
+            className="gallery-img"
+          />
         </div>
+      ))}
+    </div>
 
-        <div className="gallery-grid">
-          {items.map((item, index) => (
-            <div
-              className="gallery-item"
-              key={index}
-              data-moment={item.text}
-            >
-              <img
-                src={item.img}
-                alt={item.text}
-                className="gallery-img"
-                loading="lazy"
-              />
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </section>
+  </div>
+</section>
   );
 };
 
