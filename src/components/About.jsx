@@ -18,7 +18,7 @@ export default function About() {
           </div>
           <div className="about-image">
             <div className="image-placeholder-text">
-              <img src="public/images/IMG-20260202-WA0089.jpg" alt="" className="gallery-img" />
+              <img src="/images/IMG-20260202-WA0089.jpg" alt="" className="gallery-img" />
             </div>
           </div>
         </div>
