@@ -13,7 +13,7 @@ export default function Gift({ onClose }) {
         <p>from your loved one ❤️</p>
 
         <div className="gallery-item">
-              <img src="/images/teddy.jpg" alt="" className="gallery-img" />
+              <img src="/teddy.jpg" alt="" className="gallery-img" />
             </div>
 
         <div className="proposal-buttons">
