@@ -18,6 +18,15 @@ const Gallery = () => {
       img: "/images/IMG-20251028-WA0047.jpg",
       text: "Happiness & Laughter",
     },
+    { img: "/images/IMG_20250128_114413.jpg", text: "Smiles We Share" },
+    { img: "/images/IMG-20250313-WA0010.jpg", text: "Love & Joy" },
+    { img: "/images/IMG_20250202_182022.jpg", text: "Love & Joy" },
+    { img: "/images/WhatsApp Image 2026-02-12 at 10.31.01 PM.jpeg", text: "Love & Joy" },
+    { img: "/images/WhatsApp Image 2026-02-13 at 10.06.52 PM.jpeg", text: "You & Me Always" },
+    { img: "/images/WhatsApp Image 2026-02-13 at 10.06.52 PM1.jpeg", text: "Love & Joy" },
+    { img: "/images/WhatsApp Image 2026-02-13 at 10.06.52 PM2.jpeg", text: "My Favorite Person" },
+    { img: "/images/WhatsApp Image 2026-02-14 at 12.08.12 AM.jpeg", text: "You & Me Always" },
+
   ];
 
   return (
