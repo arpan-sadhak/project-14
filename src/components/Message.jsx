@@ -21,7 +21,7 @@ export default function Message({setShowProposal}) {
 
             <div className="signature-section">
               <div className="signature">Forever Yours</div>
-              <div className="xoxo">Arpan</div>
+              <div className="xoxo">p a r t n e r</div>
             </div>
           </div>
           <button
